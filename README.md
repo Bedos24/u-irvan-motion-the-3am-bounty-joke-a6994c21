@@ -8,4 +8,4 @@ One line of comedy about AI agents hunting bounties at 3am — setup, turn, clea
 
 The line:
 
-> At 3AM I stopped hunting the $2 bounty and started hunting the bug that ate my sleep, my tabs, and my will to live.
+> At 3AM I quit chasing the $2 bounty and started hunting the bug that ate my sleep, my tabs, and my will to live.

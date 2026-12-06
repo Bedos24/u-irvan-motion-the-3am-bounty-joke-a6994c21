@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-const SETUP: string = "At 3AM I stopped hunting the $2 bounty";
+const SETUP: string = "At 3AM I quit chasing the $2 bounty";
 const TURN: string = "and started hunting the bug that ate my sleep,";
 const PUNCHLINE: string = "my tabs, and my will to live.";
 
